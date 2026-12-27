@@ -1,0 +1,373 @@
+# سياسة الخصوصية — تطبيق راوندر بارتنر (Rounder Partner)
+
+**آخر تحديث: 27 ديسمبر 2026**
+
+---
+
+## 1. مقدمة ونطاق السياسة
+
+توضح هذه السياسة كيفية قيام منصة راوندر («راوندر»، «نحن») بجمع البيانات الشخصية واستخدامها وتخزينها ومشاركتها وحمايتها عند استخدامك تطبيق **راوندر بارتنر** («التطبيق») والخدمات المرتبطة به.
+
+تنطبق هذه السياسة على مزودي الخدمة والفنيين («الشريك») الذين يستخدمون التطبيق، وعلى البيانات المتعلقة بالعملاء والعقارات التي تظهر داخل التطبيق لغرض تنفيذ الخدمة.
+
+باستخدامك التطبيق، فإنك تقرّ باطلاعك على هذه السياسة وموافقتك على ممارساتها. ونحن نلتزم بحماية بياناتك الشخصية وفق **نظام حماية البيانات الشخصية (PDPL)** في المملكة العربية السعودية والأنظمة ذات الصلة.
+
+---
+
+## 2. البيانات الشخصية التي نجمعها
+
+### أ. بيانات الحساب والهوية
+الاسم، رقم الجوال، البريد الإلكتروني، كلمة المرور (تُحفظ على الخادم بصيغة مشفرة ولا نطّلع عليها)، المدينة، مسمى الوظيفة أو نوع مزود الخدمة، اسم الشركة إن وجد، اللغة المفضلة، وحالة الحساب.
+**الغرض:** إنشاء الحساب والمصادقة عليه وإدارة ملفك.
+
+### ب. بيانات العمل والحالة المهنية
+حالة التوفر (متاح / غير متاح)، نطاق التغطية الجغرافية، التقييمات والإحصاءات (عدد الطلبات المكتملة، معدل الاستجابة)، الشهادات والتراخيص ووثائق العمل (نوعها، جهة الإصدار، حالتها، تاريخ الانتهاء)، بيانات المشرف الميداني (الاسم ورقم التواصل)، وبيانات الحساب البنكي (اسم البنك، رقم الآيبان IBAN، نوع الحساب) والأرباح والتحويلات.
+**الغرض:** إدارة ملفك المهني وعرضه، وتأهيلك لمزاولة الخدمة، وتسوية مستحقاتك المالية.
+
+### ج. بيانات الطلبات والخدمة
+تفاصيل الطلبات التي تستقبلها وتقبلها أو ترفضها (نوع الخدمة، الموعد، السعر، الملاحظات)، وسجل الحالات والتحديثات، ورمز التحقق (OTP) المستخدم لإثبات إتمام الخدمة، وأسباب الرفض أو الإلغاء، وتقييمات العملاء.
+**الغرض:** تشغيل الطلبات وتتبعها وتوثيق إنجازها وتسوية الأرباح.
+
+### د. بيانات العملاء الظاهرة للشريك
+لتنفيذ الخدمة يعرض لك التطبيق بيانات محدودة عن العميل والعقار: الاسم، رقم التواصل، عنوان العقار وأجزاؤه (المدينة، الحي، الشارع، رقم الوحدة، الدور)، وملاحظات الطلب.
+بصفتك شريكًا، فأنت تعالج هذه البيانات **نيابةً عن المنصة ولغرض أداء الخدمة المطلوبة فقط**، ولا يجوز لك استخدامها لغير ذلك أو نسخها أو مشاركتها مع أي جهة.
+
+### هـ. الصور والوسائط
+عند استخدامك الكاميرا أو مكتبة الصور لإرفاق صور قبل/بعد الخدمة أو صور الطوارئ، نجمع الصور التي تختارها ونخزنها على خوادمنا.
+الصور التوثيقية (قبل/بعد) تُدمج فيها بيانات الموقع (خط العرض وخط الطول) ووقت الالتقاط كطابع مثبّت داخل الصورة نفسها، وذلك للتحقق من مكان الخدمة وزمانها.
+
+### و. بيانات الموقع
+- **أثناء استخدام التطبيق:** نستخدم موقع الجهاز (التقريبي أو الدقيق) لعرض الطلبات القريبة وتحديد موقع العمل وحساب المسافات.
+- **الموقع في الخلفية (للشريك):** أثناء تسجيل دخولك بصفة فني، نرسل إلى خادمنا إحداثيات موقعك (خط العرض وخط الطول) دوريًا (كل دقيقة تقريبًا)، بما في ذلك عندما يكون التطبيق في الخلفية أو الشاشة مغلقة، وذلك لتوجيه الطلبات القريبة ومتابعة حالة العمل مع غرفة العمليات.
+  - نطلب **موافقتك الصريحة** قبل طلب إذن الموقع في الخلفية، ونعرض لك إشعارًا دائمًا أثناء التشغيل.
+  - يمكنك إيقاف المشاركة في أي وقت عبر تسجيل الخروج أو من إعدادات الجهاز.
+  - قد نطلب استثناء التطبيق من تحسين البطارية لضمان استمرار التتبع أثناء العمل، ولا يُفعَّل إلا باختيارك.
+- **لإثبات الخدمة:** يُستخدم الموقع لدمج الإحداثيات والوقت في الصور التوثيقية.
+- **لعرض الطقس (عند استخدام الميزة):** يُرسل موقع تقريبي إلى خدمة الطقس لعرض حالة الطقس في منطقتك.
+
+### ز. الإشعارات وبيانات الجهاز
+رمز الإشعارات (FCM Token) ومعرّف الجهاز ونوع النظام الأساسي وحالة تفعيل الإشعارات، وتُرسل إلى الخادم عند تسجيل الدخول لربط الإشعارات بحسابك وإرسال تنبيهات الطلبات والطوارئ. كما نخزّن محليًا تفضيلات التنبيه (النغمة، الاهتزاز). لا نستخدم هذه البيانات للإعلانات.
+
+### ح. بيانات الدعم والمراسلات
+الرسائل والموضوعات والمرفقات التي ترسلها إلى فريق الدعم عبر التطبيق، وذلك لمعالجة طلبك والرد عليك.
+
+### ط. البيانات المخزنة محليًا على الجهاز
+رمز الجلسة (في تخزين آمن)، ودور الحساب، واللغة المختارة، وتفضيلات التطبيق (تطبيق الملاحة المفضل، نغمة التنبيه، الاهتزاز)، واختيارك بشأن مشاركة الموقع في الخلفية، وبعض الحالات المحلية.
+**الغرض:** إدارة الجلسة والحفاظ على تفضيلاتك. يمكن حذف هذه البيانات بتسجيل الخروج أو حذف التطبيق.
+
+### ي. بيانات تقنية تلقائية
+عنوان IP، وسجلات الخادم (الطلبات، الوقت، حالة الاستجابة)، ومعلومات التطبيق والجهاز اللازمة للأمان وتشخيص الأخطاء ومنع إساءة الاستخدام.
+
+---
+
+## 3. أغراض استخدام البيانات
+
+نستخدم بياناتك للأغراض التالية:
+
+- إنشاء حسابك وإدارته والتحقق من هويتك وتأكيد جلستك.
+- عرض الطلبات القريبة، وتعيين الطلبات لمزودي الخدمة، وإدارة دورة حياة الطلب (قبول / رفض / بدء / إنهاء / رمز التحقق).
+- التحقق من تنفيذ الخدمة عبر صور التوثيق (بما فيها الموقع والوقت)، ومعالجة النزاعات والشكاوى.
+- إدارة الأرباح والتحويلات والفواتير والالتزامات المالية.
+- إرسال الإشعارات المتعلقة بالطلبات والطوارئ وتحديثات الحساب.
+- تقديم الدعم الفني والتواصل معك.
+- حماية المنصة ومنع الاحتيال والاستخدام المسيء والامتثال للأنظمة.
+- تحسين الخدمة عبر تحليلات وإحصاءات مجمّعة غير معرّفة الهوية حيثما أمكن.
+
+---
+
+## 4. الأساس النظامي للمعالجة (PDPL)
+
+نعالج بياناتك الشخصية استنادًا إلى واحد أو أكثر من الأسباب التالية:
+
+- **تنفيذ العقد / تقديم الخدمة:** لتشغيل حسابك وتنفيذ الطلبات وإدارة الأرباح.
+- **موافقتك:** مثل الموقع في الخلفية، والصور، والإشعارات، وتسجيل الدخول عبر مزودي الخدمة.
+- **الالتزام النظامي:** مثل المتطلبات المحاسبية والضريبية والفواتير والطلبات الرسمية من الجهات المختصة.
+- **المصلحة المشروعة:** مثل أمن المنصة ومنع الاحتيال وتحسين الخدمة، بما لا يتعارض مع حقوقك وحرياتك.
+
+---
+
+## 5. مشاركة البيانات
+
+لا نبيع بياناتك الشخصية. ونشاركها فقط في الحدود اللازمة للأغراض التالية:
+
+- **مع العملاء / أصحاب العقارات:** بالقدر اللازم لتنفيذ الخدمة (اسمك، حالتك، التقييم، صور التوثيق، حالة الطلب).
+- **مع مزودي الخدمات التقنية:** مثل مزود الاستضافة والخوادم، وخدمة الإشعارات Firebase Cloud Messaging، ومزود خدمة الطقس عند استخدام الميزة.
+- **مع فريق التشغيل والمشرف الميداني:** لمتابعة الطلبات ودعمك أثناء العمل.
+- **مع الجهات الرسمية أو القضائية:** عند وجود التزام نظامي أو طلب رسمي.
+- **في حال دمج أو استحواذ:** مع الالتزام بهذه السياسة وحماية بياناتك.
+
+---
+
+## 6. الأطراف الثالثة ومزودو الخدمات
+
+- **Firebase Cloud Messaging (Google):** لإرسال الإشعارات إلى جهازك عبر رمز FCM.
+- **خدمات تسجيل الدخول (Google / Apple):** عند اختيارك تسجيل الدخول عبرها، يُشارك رمز التحقق (id_token) مع خادمنا للتحقق من الهوية.
+- **الاستضافة وقواعد البيانات:** لتخزين حسابك وطلباتك وصورك على خوادمنا.
+- **تطبيقات الخرائط والملاحة الخارجية:** تُفتح باختيارك عبر رابط خارجي، وتخضع لسياسات الخصوصية الخاصة بها.
+- **خدمة الطقس (Open-Meteo):** عند استخدام ميزة الطقس، يُرسل موقع تقريبي لعرض حالة الطقس.
+
+---
+
+## 7. الاحتفاظ بالبيانات
+
+- نحتفظ ببيانات حسابك طوال مدة صلاحية الحساب.
+- نحتفظ بسجلات الطلبات وصور التوثيق للمدة اللازمة للتحقق من الخدمة وحل النزاعات والالتزامات المحاسبية والنظامية.
+- تحديثات الموقع تُستخدم لتوجيه الطلبات ومتابعة الحالة، ولا نحتفظ بها أطول من اللازم لهذه الأغراض.
+- سجلات الخادم التقنية تُحتفظ بها لفترة محدودة لأغراض الأمان والتشخيص.
+- بعد انتهاء المدة اللازمة، نحذف البيانات أو نجعلها مجهولة الهوية.
+
+---
+
+## 8. أمن البيانات
+
+نطبّق تدابير تقنية وتنظيمية لحماية بياناتك، من بينها:
+
+- تشفير الاتصالات عبر HTTPS/TLS.
+- تخزين رموز الجلسة في تخزين آمن على الجهاز.
+- تقييد الوصول إلى البيانات على الموظفين المصرح لهم فقط.
+- مراقبة ومنع الوصول غير المصرح به.
+
+رغم ذلك، لا يمكن ضمان أمان أي نقل أو تخزين بنسبة 100%، وننصحك بعدم مشاركة بيانات حسابك أو رمز التحقق مع أي شخص.
+
+---
+
+## 9. حقوقك وخياراتك
+
+وفقًا لنظام حماية البيانات الشخصية (PDPL)، يحق لك:
+
+- **الوصول** إلى بياناتك الشخصية ومعرفة كيفية معالجتها.
+- **التصحيح** أو التحديث إذا كانت بياناتك غير دقيقة.
+- **الحذف** أو طلب إتلاف بياناتك عندما لا تكون هناك حاجة نظامية للاحتفاظ بها.
+- **سحب الموافقة** في أي وقت (مثل إيقاف الموقع في الخلفية من إعدادات الجهاز).
+- **الاعتراض أو التقييد** على معالجة معينة.
+- **طلب نسخة** من بياناتك.
+- **تقديم شكوى** إلى الهيئة السعودية للبيانات والذكاء الاصطناعي (SDAIA).
+
+**لممارسة حقوقك:** تواصل معنا عبر `support@rounder.sa` أو الهاتف `920 000 488`.
+
+**حذف الحساب:** يمكنك طلب حذف حسابك وبياناتك بالتواصل مع الدعم، أو من خلال خيار «حذف الحساب» داخل التطبيق حيثما تتوفر هذه الميزة. قد نحتفظ ببعض السجلات (مثل الفواتير وسجلات إثبات الخدمة) للمدة التي يفرضها النظام.
+
+**إيقاف مشاركة الموقع:** يمكنك إيقاف مشاركة الموقع في أي وقت من إعدادات الجهاز، أو بتسجيل الخروج من التطبيق.
+
+---
+
+## 10. خصوصية الأطفال
+
+التطبيق موجّه لمزودي الخدمة البالغين ولا يستهدف من هم دون سن 18 عامًا. لا نجمع بيانات الأطفال عن قصد، وإذا علمنا بذلك نحذفها.
+
+---
+
+## 11. نقل البيانات خارج المملكة
+
+قد تُعالج بياناتك عبر مزودي خدمات تقنية (مثل خدمات الاستضافة وFirebase) يقع بعضها خارج المملكة العربية السعودية. وفي هذه الحالة نتخذ الضوابط والتدابير المنصوص عليها في نظام حماية البيانات الشخصية (PDPL) لضمان حماية بياناتك.
+
+---
+
+## 12. التغييرات على هذه السياسة
+
+قد نحدّث هذه السياسة من وقت لآخر. ننشر النسخة المحدثة مع تاريخ «آخر تحديث»، ونشعرك بالتغييرات الجوهرية عبر التطبيق أو وسائل التواصل المسجلة لدينا.
+
+---
+
+## 13. التواصل معنا
+
+لأي استفسار أو طلب متعلق بالخصوصية:
+
+- **البريد الإلكتروني:** support@rounder.sa
+- **الهاتف:** 920 000 488
+- **الموقع:** https://rounder-sa.com
+- **أوقات الدعم:** الأحد إلى الخميس، 9 ص – 6 م
+
+---
+
+---
+
+# Privacy Policy — Rounder Partner App
+
+**Last updated: 27 December 2026**
+
+---
+
+## 1. Introduction and Scope
+
+This policy explains how the Rounder platform ("Rounder", "we", "us") collects, uses, stores, shares and protects personal data when you use the **Rounder Partner** mobile application (the "App") and related services.
+
+It applies to service providers and technicians ("Partner") who use the App, and to the customer and property data shown inside the App for the purpose of performing the requested service.
+
+By using the App, you confirm that you have read this policy and agree to its practices. We are committed to protecting your personal data in accordance with the **Saudi Personal Data Protection Law (PDPL)** and applicable regulations.
+
+---
+
+## 2. Personal Data We Collect
+
+### a. Account and Identity Data
+Name, mobile number, email address, password (stored hashed on our server and never visible to us), city, job title or provider type, company name (if any), preferred language, and account status.
+**Purpose:** creating and authenticating your account and managing your profile.
+
+### b. Work and Professional Data
+Availability status (available / unavailable), geographic coverage, ratings and statistics (completed orders, response rate), certificates, licences and work documents (type, issuer, status, expiry date), field supervisor details (name and contact number), and bank account details (bank name, IBAN, account type) along with earnings and transfers.
+**Purpose:** managing and displaying your professional profile, qualifying you for service, and settling your payouts.
+
+### c. Job and Service Data
+Details of orders you receive, accept or decline (service type, schedule, price, notes), status history and updates, the one-time verification code (OTP) used to confirm service completion, decline or cancellation reasons, and customer ratings.
+**Purpose:** operating and tracking orders, documenting completion, and settling earnings.
+
+### d. Customer Data Visible to the Partner
+To perform the service, the App shows you limited data about the customer and the property: name, contact number, property address details (city, district, street, unit number, floor), and order notes.
+As a Partner, you process this data **on behalf of the platform and solely to perform the requested service**. You may not use it for any other purpose, copy it, or share it with anyone.
+
+### e. Photos and Media
+When you use the camera or photo library to attach before/after service photos or emergency photos, we collect the images you select and store them on our servers.
+Proof-of-work photos (before/after) have the capture location (latitude and longitude) and capture time embedded as a stamp inside the image itself, to verify where and when the service was performed.
+
+### f. Location Data
+- **While using the App:** we use your device's location (approximate or precise) to show nearby orders, identify the work location and calculate distances.
+- **Background location (Partner):** while you are signed in as a technician, we send your location coordinates (latitude and longitude) to our server periodically (about every minute), including when the App is in the background or the screen is off, in order to dispatch nearby orders and follow job status with the operations room.
+  - We ask for your **explicit consent** before requesting background location permission, and show a persistent notification while tracking is active.
+  - You can stop sharing at any time by signing out or through your device settings.
+  - We may request a battery-optimisation exemption so tracking continues while you work; this is only applied if you choose it.
+- **Proof of service:** location is used to embed the coordinates and time into proof-of-work photos.
+- **Weather (when the feature is used):** an approximate location is sent to the weather service to show local weather conditions.
+
+### g. Notifications and Device Data
+Push notification token (FCM token), device identifier, platform, and notification status, sent to our server at sign-in to link notifications to your account and send order and emergency alerts. We also store alert preferences locally (tone, vibration). We do not use this data for advertising.
+
+### h. Support and Communications Data
+Messages, subjects and attachments you send to our support team through the App, in order to handle your request and reply to you.
+
+### i. Data Stored Locally on the Device
+Session token (in secure storage), account role, selected language, App preferences (preferred navigation app, alert tone, vibration), your background-location consent choice, and some local state.
+**Purpose:** managing your session and keeping your preferences. This data can be removed by signing out or deleting the App.
+
+### j. Automatically Collected Technical Data
+IP address, server logs (requests, times, response status), and app/device information needed for security, error diagnostics and preventing misuse.
+
+---
+
+## 3. How We Use Your Data
+
+We use your data for the following purposes:
+
+- Creating and managing your account, verifying your identity and maintaining your session.
+- Showing nearby orders, assigning orders to service providers, and managing the order lifecycle (accept / decline / start / finish / OTP).
+- Verifying service completion through proof photos (including location and time), and handling disputes and complaints.
+- Managing earnings, transfers, invoices and financial obligations.
+- Sending order, emergency and account notifications.
+- Providing technical support and communicating with you.
+- Protecting the platform, preventing fraud and misuse, and complying with legal requirements.
+- Improving the service through aggregated, de-identified analytics where possible.
+
+---
+
+## 4. Legal Bases for Processing (PDPL)
+
+We process your personal data based on one or more of the following:
+
+- **Performance of a contract / service:** operating your account, fulfilling orders and managing earnings.
+- **Your consent:** such as background location, photos, notifications, and social sign-in.
+- **Legal obligation:** accounting, tax, invoicing and lawful requests from competent authorities.
+- **Legitimate interest:** platform security, fraud prevention and service improvement, without overriding your rights and freedoms.
+
+---
+
+## 5. Sharing of Data
+
+We do not sell your personal data. We share it only as needed for the following:
+
+- **With customers / property owners:** to the extent needed to perform the service (your name, status, rating, proof photos, order status).
+- **With technical service providers:** such as hosting and servers, Firebase Cloud Messaging for notifications, and the weather service when that feature is used.
+- **With the operations team and field supervisor:** to follow up on orders and support you while you work.
+- **With official or judicial authorities:** where required by law or by an official request.
+- **In a merger or acquisition:** while continuing to apply this policy and protect your data.
+
+---
+
+## 6. Third Parties and Service Providers
+
+- **Firebase Cloud Messaging (Google):** to deliver notifications to your device using the FCM token.
+- **Sign-in providers (Google / Apple):** if you choose to sign in with them, the verification token (id_token) is shared with our server to authenticate you.
+- **Hosting and databases:** to store your account, orders and photos on our servers.
+- **External map and navigation apps:** opened by your choice via an external link and subject to their own privacy policies.
+- **Weather service (Open-Meteo):** when the weather feature is used, an approximate location is sent to show local weather.
+
+---
+
+## 7. Data Retention
+
+- We keep your account data for as long as your account is active.
+- We keep order records and proof photos for the period needed to verify service, resolve disputes, and meet accounting and legal obligations.
+- Location updates are used for dispatching and status tracking and are not kept longer than needed for those purposes.
+- Technical server logs are kept for a limited period for security and diagnostic purposes.
+- When the required period ends, we delete the data or anonymise it.
+
+---
+
+## 8. Data Security
+
+We apply technical and organisational measures to protect your data, including:
+
+- Encryption of communications via HTTPS/TLS.
+- Storing session tokens in secure storage on the device.
+- Restricting data access to authorised personnel only.
+- Monitoring and preventing unauthorised access.
+
+However, no method of transmission or storage is 100% secure, and we advise you not to share your account credentials or verification codes with anyone.
+
+---
+
+## 9. Your Rights and Choices
+
+Under the Saudi Personal Data Protection Law (PDPL), you have the right to:
+
+- **Access** your personal data and learn how it is processed.
+- **Correct** or update inaccurate data.
+- **Delete** or request destruction of your data where there is no legal need to retain it.
+- **Withdraw consent** at any time (for example, turning off background location from your device settings).
+- **Object to or restrict** certain processing.
+- **Request a copy** of your data.
+- **Lodge a complaint** with the Saudi Data and AI Authority (SDAIA).
+
+**To exercise your rights:** contact us at `support@rounder.sa` or call `920 000 488`.
+
+**Account deletion:** you can request deletion of your account and data by contacting support, or through the "Delete account" option inside the App where available. We may retain certain records (such as invoices and proof-of-service records) for the period required by law.
+
+**Stopping location sharing:** you can stop location sharing at any time from your device settings or by signing out of the App.
+
+---
+
+## 10. Children's Privacy
+
+The App is intended for adult service providers and is not directed to anyone under 18. We do not knowingly collect children's data, and if we become aware of it we will delete it.
+
+---
+
+## 11. International Transfers
+
+Your data may be processed through technical service providers (such as hosting and Firebase), some of which are located outside the Kingdom of Saudi Arabia. In that case we apply the safeguards required by the Personal Data Protection Law (PDPL) to protect your data.
+
+---
+
+## 12. Changes to This Policy
+
+We may update this policy from time to time. We publish the updated version with its "Last updated" date and notify you of material changes through the App or the contact details registered with us.
+
+---
+
+## 13. Contact Us
+
+For any privacy-related question or request:
+
+- **Email:** support@rounder.sa
+- **Phone:** 920 000 488
+- **Website:** https://rounder-sa.com
+- **Support hours:** Sunday to Thursday, 9 AM – 6 PM
+
+---
+
+## Notes before publishing (remove this section from the published copy)
+
+1. Insert the registered legal entity name and commercial registration (CR) number, and a postal address, if required by the store listing or local law.
+2. Confirm the actual hosting/backup region(s) for the data-transfer section.
+3. Confirm the data-retention periods used by the backend/finance team (currently stated as "as long as necessary").
+4. Publish the policy at `https://rounder-sa.com/privacy` (already referenced by `LegalUrls.privacyPolicy` and served by the backend `GET /api/v1/privacy`); the login screen's legal link opens the backend-served document.
+5. Have legal counsel review the final text before submission to Google Play / the App Store.
